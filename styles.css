@@ -1,0 +1,19 @@
+body {
+    background-color: lavender;
+    color: plum;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: white;
+}
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: white;
+}
+a {
+    color: lavender;
+}
+.more-info {
+    background-color: violet;
+}
